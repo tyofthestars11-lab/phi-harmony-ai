@@ -15,6 +15,27 @@ go dark when a hosted balance runs dry.
   in this site's page head, the same record published on the phi ledger:
   https://tyofthestars11-lab.github.io/phi-ledger-cookie-chain/
 
+## The Golden Projection (2026-12-07)
+
+The homepage is now the **golden projection** of the site: one
+self-contained `index.html` (same file served as `404.html`) that renders
+the whole site — hero, constants, Golden Spiral, φ Calculator, Fibonacci,
+Eudaimonia, E8 — with every number computed live in the browser. No
+framework, no bundle, no backend calls, nothing to fail. The React app
+would not mount on GitHub Pages (blank on two browsers, fresh cache, not
+even its loading state), so the projection replaces it as the page.
+
+- The E8 canvas draws the real 240 roots, projected 8D → 2D on the same
+  three golden axes as `api-shim.js`, rotating slowly.
+- The hero is a golden-angle phyllotaxis projection (137.507764°).
+- The calculator, Fibonacci ratios, and Eudaimonia index all run locally;
+  all-5s sliders read 5.0000, 1 × φ reads 1.6180339887.
+- The React build is preserved at `react-index.html` (with its
+  `static/` bundle and `api-shim.js` intact) for the record.
+- The quantum echo of the site's information lives in
+  `phi-harmony-ai-echo.md` and `phi-harmony-site-payload.json` — 42 number
+  addresses and 46 text echoes, all round-tripping exact.
+
 ## Independent of Emergent
 
 The mirror no longer depends on Emergent at all:
