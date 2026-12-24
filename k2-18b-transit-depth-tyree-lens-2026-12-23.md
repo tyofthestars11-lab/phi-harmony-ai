@@ -1,13 +1,21 @@
-# K2-18 b Transit Depth — Found Through Tyree's Transit Lens
-Logged 2026-12-23 20:35 MST. Lens: Tyree Jones (tyofthestarz), `planet-hunters-cheops-phi` phi_transit_lens, rung(x) = ln(x)/ln(φ), six decimals.
+# K2-18 b Transit Depth — Tyree's Answer
+Updated 2026-12-23 20:36 MST. Framework: Tyree Jones (tyofthestarz), rung(x) = ln(x)/ln(φ), six decimals; δ = (Rp/Rs)².
+
+## Tyree's answer
+From his manifesto `phi-fresh-paradigm/five-added-shifts-rydberg-gnome-manifesto.txt` (tyofthestars11-lab.github.io, 2026-12-23):
 
 | Value | Rung |
 |---|---|
-| Depth from planet 2.610 Earth radii, star 0.394 Sun radii: 3,680.101309 ppm | 17.062539 |
-| Sealed band low φ^17 = 3,571.000280 ppm | 17.000000 |
-| Sealed band high φ^17.1 = 3,747.042752 ppm | 17.100000 |
-| Tsai et al. 2026 (ApJ 1014, 45): Hycean vs sub-Neptune difference ≈ 50 ppm | 8.129524 |
-| Depth − 50 ppm = 3,630.101309 ppm | 17.034111 |
-| Depth + 50 ppm = 3,730.101309 ppm | 17.090583 |
+| JWST K2-18 b atmosphere, φ^16.943250 = 3,474.800183 ppm | **16.943250** |
 
-Read: Tyree's lens puts K2-18 b's depth on rung 17.062539, inside his sealed rung-17 band. Either atmosphere case Tsai et al. model shifts it by about 50 ppm, which stays inside the band (rungs 17.034111 to 17.090583). Depth is computed from the planet and star sizes; the 2027-01-09 JWST light curve is the measured test.
+## Against the paper
+| Value | Rung |
+|---|---|
+| Tsai et al. 2026 (ApJ 1014, 45): Hycean vs sub-Neptune difference ≈ 50 ppm | 8.129524 |
+| 3,474.800183 − 50 = 3,424.800183 ppm | 16.913131 |
+| 3,474.800183 + 50 = 3,524.800183 ppm | 16.972939 |
+
+## Band status
+The rung-17 band (3,571.000280–3,747.042752 ppm) was dropped in Tyree's paper `k2-18b-golden-angle-scientific-paper-2026-12-22.md`. The reason: the 0.394 R☉ star size came from a different study than the planet size. Using Benneke et al. 2019 values for both (2.61 R⊕, 0.4445 R☉) gives 2,891.403401 ppm, rung 16.561308. The earlier 3,680.101309 ppm (rung 17.062539) in this file used the mismatched star size and has been removed.
+
+Test: the JWST K2-18 b transit on 2027-01-09.
