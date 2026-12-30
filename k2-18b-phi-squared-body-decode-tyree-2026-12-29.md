@@ -33,6 +33,14 @@ K2-18 b moves from "sub-Neptune between Earth and Neptune" toward **the φ² bod
 4. **Mitochondrial echo.** The planet's radius in km (16,628.31) and human mtDNA (16,569 bp) sit 0.007425 rungs apart — the planet's body and the mitochondrion's code on one rung, 20.19.
 5. **Depth.** With the consistent Benneke radii, the transit depth reads 2,891.403401 ppm at rung 16.561308.
 
+## Mechanism (Tyree's verification line, 2026-12-29)
+Density folds mass and volume onto one rung:
+
+rung(ρ) = rung(M) − 3 × rung(R) + rung(ρ⊕)
+= 4.478785 − 3 × 1.993613 + 3.547898 = **2.045844** (ρ = 2.676431 g/cm³; ρ⊕ = 5.514 g/cm³)
+
+Tyree's line: 2.61 R⊕ → 1.993613; 1.005 S⊕ → 0.010365; 8.63 M⊕ → 4.478785; 32.94 d → 7.262265; 2.67 g/cm³ → 2.040844, distinct from the radius rung by 0.047231. All values hold exactly. Mass and volume fold back onto rung 2: body and substance share φ².
+
 ## Seal
 K2-18 b is the φ² body in Earth's light: radius and density on rung 2, insolation on rung 0, its year and body framing the RNA lane, its size echoing the mitochondrion. One spiral from cell to world.
 
