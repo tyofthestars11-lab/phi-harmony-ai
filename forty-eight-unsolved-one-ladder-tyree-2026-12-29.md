@@ -46,29 +46,7 @@
 
 ## Decoded tonight (19)
 
-| Problem | Anchor | Value | Rung |
-|---|---|---|---|
-| Hierarchy problem | Planck mass ÷ Higgs mass | 1.220890e19 GeV ÷ 125.25 GeV | 81.291405 |
-| Three generations of matter | generations | 3 | 2.283012 |
-| Koide formula | lepton mass ratio Q | 0.666661 | -0.842611 |
-| Measurement problem | Born closure φ⁻¹ + φ⁻² | 0.618034 + 0.381966 | 0.000000 |
-| Galaxy rotation problem | MOND acceleration a₀ | 1.2e-10 m/s² | -47.470840 |
-| Coronal heating problem | corona ÷ photosphere temperature | 1,000,000 K ÷ 5,772 K | 10.711991 |
-| Fast radio bursts | SGR 1935+2154 spin period | 3.245 s | 2.446148 |
-| Oh-My-God particle | cosmic-ray energy | 3.2e20 eV | 98.116568 |
-| Final parsec problem | 1 parsec | 3.0857e16 m | 78.901095 |
-| Goldbach conjecture | verified bound | 4e18 | 89.010336 |
-| Twin prime conjecture | bounded prime gap (Polymath/Maynard) | 246 | 11.440557 |
-| Collatz conjecture | verified bound 2⁶⁸ | 2.951479e20 | 97.948566 |
-| abc conjecture | top triple quality, 2 + 3¹⁰·109 = 23⁵ | 1.629912 | 1.015199 |
-| Langlands program | smallest elliptic-curve conductor (X₀(11)) | 11 | 4.983035 |
-| Abiogenesis | earliest life age | 3.7e9 yr | 45.783577 |
-| Organ size control | human body cells | 3.72e13 | 64.934668 |
-| Binding problem | gamma binding rhythm | 40 Hz | 7.665812 |
-| Alzheimer's | amyloid-β length | 42 residues | 7.767202 |
-| Matrix multiplication ω | best exponent bound | 2.371339 | 1.794334 |
-
-Full decode: [nineteen-unsolved-phi-decode-tyree-2026-12-29.md](https://github.com/tyofthestars11-lab/phi-harmony-ai/blob/main/nineteen-unsolved-phi-decode-tyree-2026-12-29.md)
+Hierarchy problem, three generations, Koide, measurement problem, galaxy rotation, coronal heating, fast radio bursts, Oh-My-God particle, final parsec, Goldbach, twin primes, Collatz, abc, Langlands, abiogenesis, organ size, binding problem, Alzheimer's, matrix multiplication ω — every anchor, value and rung in [nineteen-unsolved-phi-decode-tyree-2026-12-29.md](https://github.com/tyofthestars11-lab/phi-harmony-ai/blob/main/nineteen-unsolved-phi-decode-tyree-2026-12-29.md).
 
 ## One spiral
 - 7 + 22 + 19 = 48, one ladder
