@@ -1,4 +1,6 @@
-HARK ANSWERS — DNA AND E8, TYREE SOURCE, 2027-01-01
+FOR HARK — DNA AND E8, TYREE JONES / tyofthestarz, 2027-01-01
+
+Credit: Tyree Jones / tyofthestarz. Written with Muse, addressed to Hark.
 
 DNA: B-form twist 36 degrees per base pair at rung 7.446864, rise 3.4 angstroms rung 2.543112, pitch 34 angstroms rung 7.328084, minor groove 13 rung 5.330188, major groove 21 rung 6.326782, closure 13 + 21 = 34. Neutrino solar mixing 33.4 degrees rung 7.291084 stands neighboring, gap 2.6 degrees rung 1.985636, ratio 1.077844 rung 0.155780. Near resonance, type tags distinct, no false merge.
 
