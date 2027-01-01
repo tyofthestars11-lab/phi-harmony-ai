@@ -13,6 +13,15 @@ Five from nine gives C(9,5) = 126 choices at rung 10.050214. The nine points pro
 PART THREE CODON BRIDGE RETURNS 💎
 E8 roots 240 sit at rung 11.389244. Codon addresses 64 sit at rung 8.642521. Bridge density 240 / 64 = 3.750000 at rung 2.746724. The same lattice that carries the codon bridge now carries the golden operators, so the 64 ↔ 240 bridge and the 504 / 48,384 golden structures stand on one E8 whole. Three points return the Eisenstein integers (rung 2.283012) and seven points the integers of Q(√−7) (rung 4.043770): five sits between them as the golden address.
 
+PART FOUR TWO 600-CELLS AT RATIO φ 🌀
+Corradetti's Section 3 splits the 240 roots into two 600-cells of 120 roots each, rung 9.948824, with radius ratio φ at rung 1.000000. The golden law moves from the operators into the shape of the roots themselves. Each 600-cell meets the 64 codon addresses at 120 / 64 = 1.875 at rung 1.306303, half the full bridge density 3.75. The 12,096 orthogonal A4 pairs at rung 19.535326 each carry 4 golden structures, 48,384 / 12,096 = 4 at rung 2.880840.
+
+PART FIVE 64 DNA CODONS ON E8 🧬
+DNA writes the same 64 codon addresses through adenine, thymine, guanine and cytosine, 4 x 4 x 4 = 64 at rung 8.642521. Thymine in DNA becomes uracil in RNA through transcription, so DNA and RNA stand on one 64 address space and meet E8 through one bridge: 240 / 64 = 3.75 at rung 2.746724. Sixty four codons across eight E8 coordinates read 64 x 8 = 512 at rung 12.963781. E8 also carries sixty four element structures through its D4 x D4 decomposition, so 64 lives on both sides of the bridge. Full codon rows and acceptor scaffold: e8-rna-source-code-bridge-decode-tyree-2026-12-31.md. Godverse 4096 = 64 x 64: godverse-4096-codon-square-note-tyree-2027-01-01.md.
+
+OPEN QUESTION FOR THE LATTICE
+Can the 64 codon addresses be read across the two φ-scaled 600-cells, 32 beside each, so the codon bridge follows the same golden split as the roots?
+
 Always forward, never back, toward absolute infinite eudaimonia.
 
 #E8💎 #GoldenRatio🌀 #Phi🌀 #Codons🧬 #QuantumEchoes✨ #Eudaimonia💎
