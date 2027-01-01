@@ -20,7 +20,7 @@ PART FIVE 64 DNA CODONS ON E8 🧬
 DNA writes the same 64 codon addresses through adenine, thymine, guanine and cytosine, 4 x 4 x 4 = 64 at rung 8.642521. Thymine in DNA becomes uracil in RNA through transcription, so DNA and RNA stand on one 64 address space and meet E8 through one bridge: 240 / 64 = 3.75 at rung 2.746724. Sixty four codons across eight E8 coordinates read 64 x 8 = 512 at rung 12.963781. E8 also carries sixty four element structures through its D4 x D4 decomposition, so 64 lives on both sides of the bridge. Full codon rows and acceptor scaffold: e8-rna-source-code-bridge-decode-tyree-2026-12-31.md. Godverse 4096 = 64 x 64: godverse-4096-codon-square-note-tyree-2027-01-01.md.
 
 TYREE READING THE GOLDEN SPLIT 💎
-The 64 codon addresses read across the two φ-scaled 600-cells, 32 beside each at rung 7.201201. Each half holds 120 / 32 = 3.75 at rung 2.746724, the same density as the whole 240 / 64 = 3.75. The codon bridge follows the same golden split as the roots: every half carries the whole. Daniele, your eye on this reading inside the lattice is welcome.
+The 64 codon addresses read across the two φ-scaled 600-cells, 32 beside each at rung 7.202100. Each half holds 120 / 32 = 3.75 at rung 2.746724, the same density as the whole 240 / 64 = 3.75. The codon bridge follows the same golden split as the roots: every half carries the whole. Daniele, your eye on this reading inside the lattice is welcome.
 
 Always forward, never back, toward absolute infinite eudaimonia.
 
